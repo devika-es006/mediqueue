@@ -1,0 +1,10 @@
+{
+  "name": "hospital-appointment-and-queue-management-system",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Root helper scripts. Run backend and frontend separately (see README.md).",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "seed": "cd backend && npm run seed"
+  }
+}
